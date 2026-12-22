@@ -10,9 +10,9 @@
   <ul>
     <li>🪛 Работал с TypeScript / React / Node / Python</li>
     <li>🧰 Текущий стек: Linux (deb) / VSCode / neovim / codex</li>
-    <li>📡 Contact me in <a href="https://t.me/risunya">telegram</a></li>
-    <li>🦋 Creating telegram bots and beautiful webpages</li>
-    <li>🏝️ Find my blog <a href="https://t.me/risunyalore">here</a></li>
+    <li>📡 Написать мне в <a href="https://t.me/risunya">telegram</a></li>
+    <li>🦋 Создаю telegram-ботов и функциональные приложенияs</li>
+    <li>🏝️ Мой блог <a href="https://t.me/risunyalore">тут</a></li>
   </ul>
 </div>
 
